@@ -1,0 +1,91 @@
+/* css/style.css */
+:root {
+    --primary-color: #0d6efd;
+    --navy: #0a192f;
+    --navy-light: #112240;
+    --bg-color: #f8f9fa;
+    --text-color: #333;
+    --purple-accent: #6f42c1;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.wrapper {
+    flex: 1;
+}
+
+.bg-navy {
+    background-color: var(--navy) !important;
+}
+
+/* Custom Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.stat-card {
+    border-left: 5px solid var(--primary-color);
+}
+
+.stat-card.purple {
+    border-left-color: var(--purple-accent);
+}
+
+.stat-card.success {
+    border-left-color: #198754;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: white;
+    padding: 100px 0;
+}
+
+.hero-title {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* Tables */
+.table-responsive {
+    border-radius: 10px;
+    background: #fff;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Form Styles */
+.form-control {
+    border-radius: 8px;
+    padding: 10px 15px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 8px 20px;
+}
+
+/* Utilities */
+.text-purple {
+    color: var(--purple-accent) !important;
+}
