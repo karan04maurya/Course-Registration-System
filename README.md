@@ -3,6 +3,8 @@
 A complete, professional, production-style Course Registration System for a BCA college project.
 Developed by: **Karan Maurya**
 
+**Live Demo:** [https://courseregistration.infinityfreeapp.com/index.php](https://courseregistration.infinityfreeapp.com/index.php)
+
 ## 1. Project Overview
 This web-based system allows students to register securely, browse available courses, check real-time seat availability, and manage their course registrations. The administrative panel provides full control over courses, students, registrations, and analytics.
 
